@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3df"/><stop offset="1" stop-color="#b89b67"/></linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#a96b3f"/><stop offset=".5" stop-color="#5a321f"/><stop offset="1" stop-color="#24140d"/></linearGradient>
+  </defs>
+  <rect width="1100" height="520" fill="url(#bg)"/>
+  <ellipse cx="820" cy="435" rx="250" ry="34" fill="#6d4a2d" opacity=".22"/>
+  <g fill="#6d8748">
+    <path d="M875 150 C955 80 1040 120 1045 200 C960 210 890 195 875 150Z"/>
+    <path d="M900 240 C1000 205 1070 250 1045 330 C955 338 910 300 900 240Z"/>
+  </g>
+  <g fill="#7b4d2d">
+    <ellipse cx="300" cy="410" rx="28" ry="18" transform="rotate(20 300 410)"/>
+    <ellipse cx="360" cy="390" rx="28" ry="18" transform="rotate(-20 360 390)"/>
+    <ellipse cx="730" cy="420" rx="28" ry="18" transform="rotate(25 730 420)"/>
+  </g>
+  <rect x="590" y="84" rx="18" width="310" height="340" fill="#dbe0cc" opacity=".75"/>
+  <ellipse cx="745" cy="260" rx="110" ry="150" fill="#fffaf2" opacity=".97"/>
+  <rect x="654" y="166" rx="42" width="182" height="290" fill="#f7efe0" stroke="#d5c3a6" stroke-width="8"/>
+  <rect x="670" y="180" width="150" height="260" rx="24" fill="url(#coffee)" opacity=".94"/>
+  <ellipse cx="745" cy="180" rx="75" ry="18" fill="#d9c7a7"/>
+  <rect x="692" y="225" width="106" height="110" rx="10" fill="#fffaf2"/>
+  <text x="745" y="258" text-anchor="middle" fill="#482411" font-family="Georgia" font-size="22" font-weight="700">Daily Brew</text>
+  <text x="745" y="292" text-anchor="middle" fill="#482411" font-family="Georgia" font-size="18">COLD BREW</text>
+</svg>

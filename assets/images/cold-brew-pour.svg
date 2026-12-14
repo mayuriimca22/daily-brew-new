@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8efdf"/><stop offset="1" stop-color="#dac1a0"/></linearGradient></defs>
+  <rect width="900" height="900" rx="30" fill="url(#bg)"/>
+  <ellipse cx="450" cy="760" rx="290" ry="42" fill="#9a7552" opacity=".22"/>
+  <path d="M360 240 L540 240 L590 700 Q450 760 310 700Z" fill="#472916" opacity=".78"/>
+  <path d="M380 260 L520 260 L548 630 Q450 675 352 630Z" fill="#f7f1df" opacity=".96"/>
+  <ellipse cx="450" cy="635" rx="98" ry="28" fill="#4a2815"/>
+  <path d="M430 180 C430 300 520 380 520 520" fill="none" stroke="#8a552e" stroke-width="16" stroke-linecap="round"/>
+  <g fill="#482411"><ellipse cx="190" cy="710" rx="22" ry="14"/><ellipse cx="250" cy="760" rx="22" ry="14"/><ellipse cx="690" cy="690" rx="22" ry="14"/></g>
+  <text x="450" y="820" text-anchor="middle" fill="#482411" font-family="Georgia,serif" font-size="34" font-weight="700">Poured over ice</text>
+</svg>

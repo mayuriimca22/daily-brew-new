@@ -1,0 +1,28 @@
+{
+  "id": "instant-coffee",
+  "slug": "instant-coffee",
+  "name": "Sunrise Roast Instant Coffee",
+  "pack": "50 g jar",
+  "category": "Instant Coffee",
+  "description": "Great-tasting instant coffee that dissolves quickly for a convenient cup.",
+  "price": 349,
+  "mrp": 349,
+  "discount": 0,
+  "rating": 4.6,
+  "reviewCount": 58,
+  "images": ["static/images/sunrise-roast.jpg"],
+  "benefits": ["Quick preparation", "Smooth flavour", "50 g jar"],
+  "ingredients": "Instant coffee.",
+  "ingredientsDescription": "Prepare with hot water or warm milk.",
+  "servingSuggestions": ["Add 1 teaspoon to 150–180 ml hot water", "Add warm milk", "Serve iced"],
+  "faqs": [
+    {"question": "How much instant coffee should I use?", "answer": "Use about 1 teaspoon (2 g) in 150–180 ml of water."},
+    {"question": "How much caffeine does a cup contain?", "answer": "About 60 mg per cup according to the Daily Brew knowledge base."},
+    {"question": "Can I use milk?", "answer": "Yes, prepare with hot water or warm milk."},
+    {"question": "How should I store it?", "answer": "Keep the jar tightly sealed in a cool, dry place."}
+  ],
+  "reviews": [
+    {"name": "Demo Customer", "rating": 5, "date": "Demo review", "text": "Convenient and smooth instant coffee."}
+  ],
+  "shippingInformation": "Packed securely and dispatched by Daily Brew."
+}

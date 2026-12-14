@@ -1,0 +1,28 @@
+{
+  "id": "coffee-beans",
+  "slug": "coffee-beans",
+  "name": "Monsoon Reserve Coffee Beans",
+  "pack": "250 g pack",
+  "category": "Artisan Coffee Beans",
+  "description": "Freshly roasted medium-dark coffee beans with a naturally rich flavour.",
+  "price": 499,
+  "mrp": 499,
+  "discount": 0,
+  "rating": 4.7,
+  "reviewCount": 72,
+  "images": ["static/images/monsoon-reserve.jpg"],
+  "benefits": ["Freshly roasted", "Naturally rich", "250 g pack"],
+  "ingredients": "100% roasted coffee beans.",
+  "ingredientsDescription": "Whole or ground beans can be brewed for cold brew and pour-over.",
+  "servingSuggestions": ["Use 15 g per 250 ml", "Steep cold brew for 12–16 hours", "Store airtight away from sunlight"],
+  "faqs": [
+    {"question": "How should I store the beans?", "answer": "Store in an airtight container away from sunlight and use within 4 weeks."},
+    {"question": "Are these whole beans?", "answer": "Product label details may vary; confirm selected grind at checkout."},
+    {"question": "Can I use them for cold brew?", "answer": "Use coarse-ground beans for a 1:8 coffee-to-water cold brew ratio."},
+    {"question": "How quickly should I use them?", "answer": "Use within 4 weeks of opening for freshness."}
+  ],
+  "reviews": [
+    {"name": "Demo Customer", "rating": 5, "date": "Demo review", "text": "Rich and fresh-tasting beans."}
+  ],
+  "shippingInformation": "Packed securely and dispatched by Daily Brew."
+}

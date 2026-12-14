@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <rect width="500" height="500" fill="#f3ead8"/>
+  <ellipse cx="250" cy="440" rx="155" ry="22" fill="#9e7b54" opacity=".22"/>
+  <path d="M135 105 Q250 70 365 105 L350 420 Q250 445 150 420Z" fill="#d7bc91"/>
+  <path d="M145 100 Q250 60 355 100 L345 145 Q250 165 155 145Z" fill="#c8a879"/>
+  <g fill="#482411" text-anchor="middle" font-family="Georgia">
+    <text x="250" y="220" font-size="30" font-weight="700">Daily Brew</text>
+    <text x="250" y="280" font-size="24" letter-spacing="3">COFFEE BEANS</text>
+  </g>
+  <g fill="#4a2b1b">
+    <ellipse cx="90" cy="420" rx="25" ry="16" transform="rotate(20 90 420)"/>
+    <ellipse cx="410" cy="390" rx="25" ry="16" transform="rotate(-18 410 390)"/>
+  </g>
+</svg>

@@ -1,0 +1,270 @@
+[
+  {
+    "id": "kb-001",
+    "topic": "storage",
+    "title": "Cold Brew and Coffee Beans Storage",
+    "text": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.",
+    "keywords": [
+      "storage", "store", "fridge", "refrigerate", "refrigerated", "temperature",
+      "cold brew", "beans", "coffee beans", "airtight", "sunlight", "shelf life",
+      "expiry", "days", "weeks", "open", "opened", "chalega", "rakhna", "khulne"
+    ],
+    "metadata": {
+      "source": "assignment_original",
+      "is_hypothetical": false
+    }
+  },
+  {
+    "id": "kb-002",
+    "topic": "brewing",
+    "title": "Home Cold Brew Preparation",
+    "text": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "keywords": [
+      "brewing", "brew", "prepare", "preparation", "make", "recipe", "cold brew",
+      "ratio", "coarse", "water", "steep", "strain", "hours", "home", "kaise", "banaye"
+    ],
+    "metadata": {
+      "source": "assignment_original",
+      "is_hypothetical": false
+    }
+  },
+  {
+    "id": "kb-003",
+    "topic": "health-safety",
+    "title": "Health Safety and Medical Disclaimer",
+    "text": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice.",
+    "keywords": [
+      "health", "safety", "medical", "pregnancy", "pregnant", "heart", "cardiac",
+      "blood pressure", "bp", "medication", "medicine", "doctor", "safe", "breastfeeding",
+      "diabetes", "consult", "disease", "condition", "health-safety"
+    ],
+    "metadata": {
+      "source": "assignment_original",
+      "is_hypothetical": false
+    }
+  },
+  {
+    "id": "kb-004",
+    "topic": "orders",
+    "title": "Order Dispatch, Delivery Timeline, and Order Status",
+    "text": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team.",
+    "keywords": [
+      "order", "orders", "status", "track", "tracking", "ship", "shipping", "dispatch",
+      "delivery", "deliver", "pin code", "pincode", "business days", "where", "kahan",
+      "kab", "aayega", "pahuchega", "order number"
+    ],
+    "metadata": {
+      "source": "assignment_original",
+      "is_hypothetical": false
+    }
+  },
+  {
+    "id": "kb-005",
+    "topic": "caffeine",
+    "title": "Caffeine Content in Cold Brew and Instant Coffee",
+    "text": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg.",
+    "keywords": [
+      "caffeine", "mg", "200 ml", "strength", "strong", "kitna", "energy"
+    ],
+    "metadata": {
+      "source": "assignment_original",
+      "is_hypothetical": false
+    }
+  },
+  {
+    "id": "kb-006",
+    "topic": "product-info",
+    "title": "Daily Brew Product Range",
+    "text": "[Hypothetical sample company information] Daily Brew offers three core product lines: Ready-to-Drink Cold Brew Coffee (200 ml glass bottles in Classic Black and Smooth Vanilla), Whole & Ground Coffee Beans (250 g and 500 g packs in Medium-Dark Roast), and Freeze-Dried Instant Coffee (50 g and 100 g jars).",
+    "keywords": [
+      "product", "products", "range", "sell", "menu", "cold brew", "beans", "instant",
+      "pack", "size", "sizes", "bottle", "jar", "roast", "vanilla", "classic", "variants"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-007",
+    "topic": "ingredients",
+    "title": "Ingredients and Allergen Information",
+    "text": "[Hypothetical sample company information] Daily Brew Classic Black Cold Brew contains only filtered water and 100% single-origin Indian Arabica coffee with zero added sugar and no artificial preservatives. Smooth Vanilla Cold Brew includes natural vanilla extract. All Daily Brew products are 100% vegetarian, dairy-free, and gluten-free.",
+    "keywords": [
+      "ingredients", "ingredient", "sugar", "preservatives", "arabica", "robusta",
+      "vegan", "vegetarian", "dairy", "gluten", "allergen", "allergy", "calories", "natural"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-008",
+    "topic": "brewing",
+    "title": "Instant Coffee Preparation Guide",
+    "text": "[Hypothetical sample company information] To prepare Daily Brew Instant Coffee, add 1 teaspoon (about 2 g) of instant coffee to 150–180 ml of hot water or warm milk. Stir well and add sugar or ice if preferred.",
+    "keywords": [
+      "instant", "instant coffee", "prepare", "make", "brew", "teaspoon", "milk",
+      "hot water", "iced", "recipe", "cup", "how to make"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-009",
+    "topic": "brewing",
+    "title": "French Press and Pour-Over Brewing for Beans",
+    "text": "[Hypothetical sample company information] For Daily Brew Coffee Beans in a French Press, use 15 g of coarse-ground coffee per 250 ml of hot water (92–95°C) and steep for 4 minutes before pressing. For Pour-Over, use medium-fine grind at the same 1:16 coffee-to-water ratio and brew over 2.5–3 minutes.",
+    "keywords": [
+      "french press", "pour over", "pour-over", "beans", "coffee beans", "brew",
+      "grind", "temperature", "ratio", "grams", "hot coffee", "filter"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-010",
+    "topic": "storage",
+    "title": "Instant Coffee and Unopened Cold Brew Storage",
+    "text": "[Hypothetical sample company information] Store Daily Brew Instant Coffee jars tightly sealed in a cool, dry place away from moisture; consume within 3 months of opening for best aroma. Unopened cold brew bottles should still be kept chilled at 2–6°C until the best-before date printed on the cap.",
+    "keywords": [
+      "instant", "jar", "moisture", "cool", "dry", "unopened", "cold brew",
+      "best before", "storage", "store", "shelf life"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-011",
+    "topic": "caffeine",
+    "title": "Coffee Beans Caffeine and Decaf Availability",
+    "text": "[Hypothetical sample company information] One 250 ml brewed cup made from Daily Brew Medium-Dark Roast Coffee Beans typically contains about 95–120 mg of caffeine depending on brew strength. Daily Brew does not currently sell decaf coffee.",
+    "keywords": [
+      "caffeine", "beans", "coffee beans", "decaf", "decaffeinated", "cup",
+      "mg", "caffeine free", "low caffeine"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-012",
+    "topic": "offers",
+    "title": "Current Discounts and Bundle Offers",
+    "text": "[Hypothetical sample company information] New customers get 10% off their first order using code BREW10 at checkout. We also offer a Starter Trio Bundle (1 Cold Brew 4-pack + 250 g Beans + 50 g Instant) at 15% off the combined MRP. Promo codes cannot be combined with bundle discounts.",
+    "keywords": [
+      "offer", "offers", "discount", "coupon", "promo", "code", "deal", "sale",
+      "bundle", "first order", "price", "save", "brew10", "combo"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-013",
+    "topic": "shipping",
+    "title": "Shipping Charges and Serviceable Locations",
+    "text": "[Hypothetical sample company information] Daily Brew ships across serviceable Indian pin codes. Orders above ₹499 qualify for free standard shipping; orders below ₹499 carry a flat ₹60 shipping fee. Cold brew orders are packed in insulated chill-packs for transit.",
+    "keywords": [
+      "shipping", "delivery fee", "charge", "free shipping", "cost", "india",
+      "pin code", "international", "chill", "insulated", "packaging"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-014",
+    "topic": "returns",
+    "title": "Return and Replacement Policy",
+    "text": "[Hypothetical sample company information] Because coffee and cold brew are perishable food items, opened or consumed products cannot be returned. However, if you receive a damaged, leaked, expired, or wrong item, share your order number and photos with customer support within 48 hours of delivery for a free replacement.",
+    "keywords": [
+      "return", "returns", "replace", "replacement", "damaged", "broken", "leaked",
+      "leak", "arrived", "wrong item", "expired", "spoiled", "stale", "bad"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-015",
+    "topic": "refunds",
+    "title": "Order Cancellation and Refund Policy",
+    "text": "[Hypothetical sample company information] Orders can be cancelled before dispatch by contacting support with your order number. Once approved for cancellation or verified transit damage, refunds are processed to the original payment method within 5–7 business days.",
+    "keywords": [
+      "refund", "refunds", "cancel", "cancellation", "money back", "payment",
+      "days", "wallet", "upi", "card"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-016",
+    "topic": "support",
+    "title": "Customer Support Contact and Escalation",
+    "text": "[Hypothetical sample company information] Daily Brew customer support is available Monday to Saturday, 9:00 AM to 6:00 PM IST. You can reach our human support team at support@dailybrew.example or via WhatsApp support with your order number and issue summary. Complaint escalations receive a response within 24 business hours.",
+    "keywords": [
+      "support", "contact", "help", "email", "phone", "whatsapp", "complaint",
+      "escalate", "human", "agent", "team", "hours", "timing", "angry", "upset",
+      "issue", "worst", "terrible", "pathetic", "horrible", "frustrated",
+      "disappointed", "unacceptable", "service"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-017",
+    "topic": "product-info",
+    "title": "Grind Options for Daily Brew Coffee Beans",
+    "text": "[Hypothetical sample company information] Daily Brew Coffee Beans are available as Whole Beans, Coarse Grind (best for Cold Brew and French Press), Medium Grind (best for Pour-Over and Drip), and Fine Grind (best for Espresso and Moka Pot).",
+    "keywords": [
+      "grind", "whole bean", "coarse", "medium", "fine", "espresso", "moka pot",
+      "french press", "beans", "coffee beans"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  },
+  {
+    "id": "kb-018",
+    "topic": "brewing",
+    "title": "How to Serve Ready-to-Drink Cold Brew",
+    "text": "[Hypothetical sample company information] Daily Brew Ready-to-Drink Cold Brew bottles can be enjoyed chilled straight from the fridge over ice, or diluted 1:1 with milk, oat milk, or tonic water for a lighter drink.",
+    "keywords": [
+      "serve", "serving", "ready to drink", "ice", "oat milk", "dilute", "taste"
+    ],
+    "metadata": {
+      "source": "hypothetical_sample",
+      "is_hypothetical": true,
+      "note": "Hypothetical sample company information created for Phase 1."
+    }
+  }
+]

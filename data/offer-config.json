@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "title": "A little more coffee, a little more joy!",
+  "description": "Buy 2 Get 1 Free on selected Daily Brew products.",
+  "code": "BREW15",
+  "discountType": "percentage",
+  "discountValue": 15,
+  "startDate": "2026-12-01T00:00:00+05:30",
+  "endDate": "2027-01-31T23:59:59+05:30"
+}

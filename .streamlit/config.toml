@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#A96545"
+backgroundColor = "#F8F5EF"
+secondaryBackgroundColor = "#FFFEFB"
+textColor = "#241912"
+borderColor = "#E9E0D3"
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "large"
+buttonRadius = "full"
+showWidgetBorder = true
+baseFontSize = 16
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+
+[server]
+enableStaticServing = true
+port = 8502

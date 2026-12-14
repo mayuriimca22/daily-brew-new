@@ -1,0 +1,54 @@
+{
+  "id": "hazelnut-cold-brew",
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "pack": "200 ml x 6 pack",
+  "category": "Flavoured Cold Brew",
+  "description": "Silky cold brew with warm hazelnut notes, slow-brewed for an aromatic and mellow drinking experience.",
+  "price": 570,
+  "mrp": 630,
+  "discount": 10,
+  "rating": 4.7,
+  "reviewCount": 84,
+  "images": [
+    "static/images/hero-coffee.jpg",
+    "assets/images/cold-brew-pour.svg",
+    "assets/images/cold-brew-beans.svg"
+  ],
+  "benefits": [
+    "Slow brewed for 16 hours",
+    "Smooth hazelnut aroma with balanced coffee flavour",
+    "Ready to drink and conveniently packaged"
+  ],
+  "ingredients": "Brewed coffee, filtered water, and natural hazelnut flavour.",
+  "ingredientsDescription": "Balanced cold brew with a warm, aromatic hazelnut finish.",
+  "servingSuggestions": [
+    "Serve chilled over ice",
+    "Pair with warm milk",
+    "Use in a coffee dessert recipe"
+  ],
+  "faqs": [
+    {
+      "question": "How long does Daily Brew Cold Brew last after opening?",
+      "answer": "Refrigerate at 2–6°C and finish within 7 days after opening."
+    },
+    {
+      "question": "Does this coffee contain added sugar?",
+      "answer": "Check the sealed product label for the final ingredient and sugar declaration."
+    },
+    {
+      "question": "How much caffeine does one bottle contain?",
+      "answer": "One 200 ml bottle contains approximately 150 mg of caffeine."
+    },
+    {
+      "question": "Can I drink it with milk?",
+      "answer": "Yes. Hazelnut Cold Brew pairs especially well with chilled or warm milk."
+    }
+  ],
+  "reviews": [
+    {"name": "Rhea Kapoor", "rating": 5, "date": "Demo review - 12 Nov 2026", "text": "Warm hazelnut aroma with a smooth coffee base. Lovely over ice."},
+    {"name": "Sahil D.", "rating": 5, "date": "Demo review - 3 Nov 2026", "text": "Balanced sweetness and a clean finish. Excellent for an afternoon break."},
+    {"name": "Neha Jain", "rating": 4, "date": "Demo review - 22 Oct 2026", "text": "The hazelnut flavour is noticeable without overpowering the coffee."}
+  ],
+  "shippingInformation": "Packed safely and dispatched as described in the Daily Brew support policy."
+}

@@ -1,0 +1,121 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,8774227366,2026-12-12T06:00:00,email,Where is my order? It has been days without an update.,open
+T504,8774227366,2026-12-08T07:00:00,whatsapp,"I want a refund for my order, please help.",open
+T505,9636802975,2026-12-12T00:00:00,email,"I want a refund for my order, please help.",open
+T506,9636802975,2026-12-07T11:00:00,whatsapp,Kindly confirm when my parcel will arrive.,open
+T507,9646613428,2026-12-09T04:00:00,whatsapp,Kindly confirm when my parcel will arrive.,open
+T508,9646613428,2026-12-07T01:00:00,whatsapp,Where is my order? It has been days without an update.,open
+T509,9646613428,2026-12-10T11:00:00,whatsapp,"My shipment seems delayed, can you check with the courier?",open
+T510,9957623800,2026-12-12T05:00:00,whatsapp,Where is my order? It has been days without an update.,open
+T511,9957623800,2026-12-09T01:00:00,whatsapp,Order still stuck in transit. Please share AWB status.,open
+T512,9957623800,2026-11-17T07:00:00,whatsapp,"Thanks, received my cold brew package today!",closed
+T513,9140942292,2026-12-06T01:00:00,email,"My shipment seems delayed, can you check with the courier?",open
+T514,9140942292,2026-12-08T00:00:00,email,Where is my order? It has been days without an update.,open
+T515,9967698610,2026-12-09T01:00:00,whatsapp,Has my coffee order been shipped yet?,open
+T516,9967698610,2026-12-11T03:00:00,whatsapp,"I want a refund for my order, please help.",open
+T517,9967698610,2026-11-20T11:00:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T518,9116095815,2026-12-08T05:00:00,whatsapp,Where is my order? It has been days without an update.,open
+T519,9116095815,2026-12-10T07:00:00,email,Has my coffee order been shipped yet?,open
+T520,9116095815,2026-12-10T04:00:00,whatsapp,Kindly confirm when my parcel will arrive.,open
+T521,9116095815,2026-12-02T09:00:00,whatsapp,"Issue resolved, appreciate the quick tracking link.",closed
+T522,9845495029,2026-12-08T01:00:00,whatsapp,"My shipment seems delayed, can you check with the courier?",open
+T523,9845495029,2026-12-06T11:00:00,whatsapp,Order still stuck in transit. Please share AWB status.,open
+T524,9845495029,2026-11-27T07:00:00,whatsapp,"Issue resolved, appreciate the quick tracking link.",closed
+T525,9081249799,2026-12-05T23:42:00,whatsapp,"I want a refund for my order, please help.",open
+T526,9928639738,2026-12-07T04:46:00,whatsapp,"I want a refund for my order, please help.",open
+T527,9859731689,2026-12-02T06:44:00,email,"Got the replacement pack, closing this request.",closed
+T528,9034084236,2026-12-07T01:37:00,email,Kindly confirm when my parcel will arrive.,open
+T529,7096300902,2026-11-15T21:50:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T530,9031682744,2026-12-08T23:33:00,email,"I want a refund for my order, please help.",open
+T531,9689431184,2026-12-04T02:07:00,email,Has my coffee order been shipped yet?,open
+T532,8825659979,2026-12-01T06:47:00,email,"Got the replacement pack, closing this request.",closed
+T533,9921631697,2026-12-11T02:18:00,whatsapp,Kindly confirm when my parcel will arrive.,open
+T534,8048879071,2026-12-07T05:24:00,email,Where is my order? It has been days without an update.,open
+T535,8857553014,2026-12-11T00:38:00,whatsapp,"My shipment seems delayed, can you check with the courier?",open
+T536,8732885741,2026-11-27T05:19:00,whatsapp,"Issue resolved, appreciate the quick tracking link.",closed
+T537,9771031132,2026-11-28T08:31:00,whatsapp,"Thanks, received my cold brew package today!",closed
+T538,8067495923,2026-11-18T03:23:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T539,9756095437,2026-11-30T06:14:00,email,"Got the replacement pack, closing this request.",closed
+T540,8814265799,2026-11-25T06:58:00,whatsapp,"Thanks, received my cold brew package today!",closed
+T541,9084252324,2026-11-13T06:24:00,email,"Thanks, received my cold brew package today!",closed
+T542,9147945817,2026-12-10T06:04:00,whatsapp,"My shipment seems delayed, can you check with the courier?",open
+T543,8816866268,2026-12-06T22:57:00,whatsapp,"I want a refund for my order, please help.",open
+T544,8018181586,2026-12-02T22:38:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T545,8855490631,2026-12-12T00:51:00,whatsapp,"My shipment seems delayed, can you check with the courier?",open
+T546,9088862539,2026-12-11T08:45:00,whatsapp,"Received wrong item or damaged bottle, need urgent support.",open
+T547,9153537934,2026-12-09T08:17:00,email,Where is my order? It has been days without an update.,open
+T548,9853536830,2026-11-26T09:30:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T549,9748668339,2026-11-16T04:07:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T550,8726444612,2026-12-04T04:52:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T551,8795320121,2026-12-07T06:08:00,email,"Received wrong item or damaged bottle, need urgent support.",open
+T552,8058557203,2026-11-26T03:18:00,whatsapp,"Issue resolved, appreciate the quick tracking link.",closed
+T553,9645575298,2026-12-01T22:45:00,email,"Got the replacement pack, closing this request.",closed
+T554,9698429450,2026-12-12T01:22:00,email,Has my coffee order been shipped yet?,open
+T555,8716927215,2026-12-03T03:48:00,whatsapp,"Issue resolved, appreciate the quick tracking link.",closed
+T556,9765907088,2026-12-11T05:36:00,whatsapp,"Received wrong item or damaged bottle, need urgent support.",open
+T557,9665026398,2026-12-08T04:17:00,email,Where is my order? It has been days without an update.,open
+T558,8845935572,2026-12-06T08:50:00,email,Has my coffee order been shipped yet?,open
+T559,8715684813,2026-12-05T05:17:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T560,9084359498,2026-12-07T08:40:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T561,8831227574,2026-12-07T03:19:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T562,9754099326,2026-11-28T04:44:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T563,8028761086,2026-11-13T03:15:00,email,"Got the replacement pack, closing this request.",closed
+T564,9067805802,2026-12-10T04:26:00,email,Has my coffee order been shipped yet?,open
+T565,8750550084,2026-12-06T23:23:00,email,"Tracking says delivered, but I have not received my package.",open
+T566,9033244151,2026-11-17T23:05:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T567,7054988206,2026-12-08T10:53:00,email,Kindly confirm when my parcel will arrive.,open
+T568,9677416376,2026-12-07T06:33:00,email,"I want a refund for my order, please help.",open
+T569,8714963880,2026-12-07T02:43:00,whatsapp,"Got the replacement pack, closing this request.",closed
+T570,9694214382,2026-12-12T03:40:00,email,Where is my order? It has been days without an update.,open
+T571,9177834855,2026-11-25T23:58:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T572,7015820356,2026-12-04T09:52:00,whatsapp,Kindly confirm when my parcel will arrive.,open
+T573,8721819185,2026-11-29T05:31:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T574,8033978249,2026-12-07T05:58:00,whatsapp,Has my coffee order been shipped yet?,open
+T575,9120298660,2026-12-11T05:01:00,email,"Received wrong item or damaged bottle, need urgent support.",open
+T576,9134194479,2026-12-09T23:44:00,whatsapp,"Received wrong item or damaged bottle, need urgent support.",open
+T577,8036998038,2026-11-12T07:24:00,email,"Got the replacement pack, closing this request.",closed
+T578,8763640499,2026-11-19T21:10:00,whatsapp,"Thanks, received my cold brew package today!",closed
+T579,8718359252,2026-12-05T07:12:00,email,"I want a refund for my order, please help.",open
+T580,9847763008,2026-11-13T08:43:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T581,9648658617,2026-11-16T06:43:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T582,9644355473,2026-12-06T00:52:00,email,"I want a refund for my order, please help.",open
+T583,7025946545,2026-11-12T00:40:00,whatsapp,"Issue resolved, appreciate the quick tracking link.",closed
+T584,8023141087,2026-12-07T07:56:00,email,Kindly confirm when my parcel will arrive.,open
+T585,8765804273,2026-11-17T01:39:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T586,7098227303,2026-12-07T05:39:00,email,"Got the replacement pack, closing this request.",closed
+T587,9183363160,2026-12-03T03:06:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T588,7053507489,2026-12-02T00:36:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T589,8781971316,2026-12-11T00:29:00,email,Has my coffee order been shipped yet?,open
+T590,9822489409,2026-12-04T05:41:00,email,Order still stuck in transit. Please share AWB status.,open
+T591,7065910756,2026-11-23T10:51:00,whatsapp,"Got the replacement pack, closing this request.",closed
+T592,9959370777,2026-11-23T22:59:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T593,9795282470,2026-11-25T02:52:00,email,"Thanks, received my cold brew package today!",closed
+T594,9770394554,2026-12-09T07:53:00,email,"My shipment seems delayed, can you check with the courier?",open
+T595,9120993268,2026-11-12T22:13:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T596,9940158366,2026-12-09T04:03:00,email,Order still stuck in transit. Please share AWB status.,open
+T597,9721457410,2026-11-17T09:18:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T598,8038553319,2026-12-06T03:12:00,email,"I want a refund for my order, please help.",open
+T599,8877493234,2026-11-23T08:01:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T600,8810289289,2026-12-03T21:39:00,email,"My shipment seems delayed, can you check with the courier?",open
+T601,9779244185,2026-12-04T04:23:00,email,"Delivery completed, thank you Daily Brew team.",closed
+T602,9894560158,2026-12-12T01:46:00,whatsapp,Has my coffee order been shipped yet?,open
+T603,9865686520,2026-11-14T04:59:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T604,8886134287,2026-12-05T00:55:00,email,Where is my order? It has been days without an update.,open
+T605,8011097552,2026-11-12T00:36:00,whatsapp,"Issue resolved, appreciate the quick tracking link.",closed
+T606,8882884346,2026-11-13T21:45:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T607,7020570592,2026-12-01T05:52:00,email,"Thanks, received my cold brew package today!",closed
+T608,8883542887,2026-12-01T01:31:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T609,9946632757,2026-11-23T07:10:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T610,9673709724,2026-12-03T22:22:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T611,7086397676,2026-12-11T10:13:00,whatsapp,"Received wrong item or damaged bottle, need urgent support.",open
+T612,9081249799,2026-11-21T21:36:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T613,9928639738,2026-11-15T02:53:00,whatsapp,"Delivery completed, thank you Daily Brew team.",closed
+T614,9859731689,2026-11-14T10:42:00,email,"Thanks, received my cold brew package today!",closed
+T615,9034084236,2026-12-04T00:19:00,email,"Received wrong item or damaged bottle, need urgent support.",open
+T616,7096300902,2026-12-04T08:06:00,email,"Thanks, received my cold brew package today!",closed
+T617,9031682744,2026-11-26T04:18:00,email,"Issue resolved, appreciate the quick tracking link.",closed
+T618,9689431184,2026-11-12T03:47:00,email,"Thanks, received my cold brew package today!",closed
+T619,8825659979,2026-12-11T03:03:00,email,"Tracking says delivered, but I have not received my package.",open
+T620,9921631697,2026-11-27T06:16:00,email,"Got the replacement pack, closing this request.",closed

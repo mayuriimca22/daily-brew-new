@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6eddd"/><stop offset="1" stop-color="#dfc9a9"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b321b"/><stop offset=".55" stop-color="#1f1008"/><stop offset="1" stop-color="#0e0805"/></linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="30" fill="url(#bg)"/>
+  <circle cx="760" cy="190" r="150" fill="#91a66a" opacity=".18"/>
+  <ellipse cx="450" cy="790" rx="270" ry="34" fill="#8b633f" opacity=".22"/>
+  <path d="M170 180 C240 130 300 170 300 230 C220 250 180 220 170 180Z" fill="#728a4d"/>
+  <path d="M680 610 C770 540 820 590 790 680 C710 700 650 670 680 610Z" fill="#728a4d"/>
+  <g fill="#4a2c1c">
+    <ellipse cx="155" cy="720" rx="20" ry="13" transform="rotate(20 155 720)"/>
+    <ellipse cx="210" cy="680" rx="20" ry="13" transform="rotate(-25 210 680)"/>
+    <ellipse cx="690" cy="790" rx="20" ry="13" transform="rotate(15 690 790)"/>
+    <ellipse cx="745" cy="735" rx="20" ry="13" transform="rotate(-18 745 735)"/>
+  </g>
+  <g>
+    <rect x="305" y="130" rx="58" ry="58" width="290" height="570" fill="#ece2cf" stroke="#c7aa80" stroke-width="8"/>
+    <rect x="325" y="150" rx="42" width="250" height="530" fill="url(#glass)"/>
+    <rect x="347" y="218" rx="16" width="206" height="275" fill="#fff7e8" opacity=".96"/>
+    <rect x="327" y="142" width="246" height="74" rx="38" fill="#8a5a34"/>
+    <rect x="350" y="130" width="200" height="44" rx="22" fill="#3d2416"/>
+    <ellipse cx="450" cy="495" rx="112" ry="18" fill="#d6b786" opacity=".35"/>
+    <g fill="#482411" text-anchor="middle" font-family="Georgia,serif">
+      <text x="450" y="280" font-size="35" font-weight="700">Daily Brew</text>
+      <text x="450" y="330" font-size="23" letter-spacing="3">COLD BREW</text>
+      <text x="450" y="392" font-size="22">CLASSIC</text>
+      <text x="450" y="425" font-size="18">200 ml</text>
+    </g>
+  </g>
+</svg>
